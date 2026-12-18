@@ -1,0 +1,12 @@
+[package]
+name = "urdu"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+rusroid = { path = "../../crates/rusroid" }
+rusroid-cli = { path = "../../crates/rusroid-cli" }
+
+[lints.rust]
+unsafe_code = "forbid"

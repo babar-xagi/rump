@@ -1,0 +1,18 @@
+[package]
+name = "rusroid-cli"
+version = "0.1.1-dev"
+edition = "2021"
+publish = false
+description = "Project generator and host commands for Rusroid apps"
+
+[dependencies]
+rusroid = { path = "../rusroid" }
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[[bin]]
+# The executable shares the library's public name. Only generate the library docs.
+name = "rusroid"
+path = "src/bin/rusroid.rs"
+doc = false

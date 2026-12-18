@@ -1,0 +1,9 @@
+[package]
+name = "rusroid"
+version = "0.1.1-dev"
+edition = "2021"
+publish = false
+description = "Offline Android screen builder and APK compiler"
+
+[lints.rust]
+unsafe_code = "forbid"
